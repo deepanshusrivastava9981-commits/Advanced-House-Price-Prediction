@@ -6,7 +6,7 @@ The project includes multiple ML models, model comparison, feature importance an
 
 🚀 Live Demo
 
-"Click Here to View Live Application" (PASTE_YOUR_STREAMLIT_DEPLOYMENT_LINK_HERE)
+"Click Here to View Live Application" (https://advanced-house-prediction-2026.streamlit.app/)
 
 📌 Project Overview
 
