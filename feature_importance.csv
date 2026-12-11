@@ -1,0 +1,12 @@
+Feature,Importance
+num__area_sqft,0.7840001108046202
+cat__location_Hazratganj,0.15234936381024755
+cat__location_Gomti Nagar,0.026636144489797724
+cat__location_Jankipuram,0.010651468238161703
+cat__location_Alambagh,0.008333004696141635
+cat__location_Aliganj,0.006588786231525191
+cat__location_Indira Nagar,0.004880943543745249
+num__bedrooms,0.003984510484179887
+num__age_years,0.0012858328736538953
+num__bathrooms,0.0007014747438862835
+num__parking,0.0005883600840407854
